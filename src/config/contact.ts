@@ -11,9 +11,4 @@ export const COMMUNICATION_CONTACTS: CommunicationContact[] = [
     email: "learning@primelearning.ae",
     contactName: "[removed]",
   },
-  {
-    division: "Staff Augmentation & Hiring",
-    email: "staffing@primelearning.ae",
-    contactName: "[removed]",
-  },
 ];
