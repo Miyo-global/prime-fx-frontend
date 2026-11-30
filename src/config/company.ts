@@ -1,7 +1,4 @@
 import { OFFICE_LOCATION, OFFICE_MAPS_URL } from "@/config/pricing";
-import {
-  COMMUNICATION_CONTACTS,
-} from "@/config/contact";
 
 /** Single source of truth for company identity, offices, and contact channels. */
 
@@ -68,13 +65,6 @@ export const CONTACT_CHANNELS: ContactChannel[] = [
     email: "learning@primelearning.ae",
   },
 ];
-
-/** Primary human contact, sourced from the shared communication config. */
-export const PRIMARY_CONTACT = {
-  name: COMMUNICATION_CONTACTS[0].contactName,
-  division: COMMUNICATION_CONTACTS[0].division,
-  email: COMMUNICATION_CONTACTS[0].email,
-} as const;
 
 export type SocialLink = {
   label: string;
