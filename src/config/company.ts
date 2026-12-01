@@ -71,7 +71,6 @@ export const CONTACT_CHANNELS: ContactChannel[] = [
 
 /** Primary human contact, sourced from the shared communication config. */
 export const PRIMARY_CONTACT = {
-  name: COMMUNICATION_CONTACTS[0].contactName,
   division: COMMUNICATION_CONTACTS[0].division,
   email: COMMUNICATION_CONTACTS[0].email,
 } as const;

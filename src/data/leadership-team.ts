@@ -65,21 +65,6 @@ export const LEADERSHIP_TEAM: LeadershipMember[] = [
     ],
   },
   {
-    name: "[removed]",
-    role: "India Business Head",
-    portrait: teamPortrait("removed.png"),
-    portraitZoom: 1.45,
-    summary:
-      "Leads university partnerships and business development for outcome-driven AI & tech training bringing hands-on, industry-ready programmes to campuses across India.",
-    highlights: [
-      "Partners with universities and colleges to bridge academia ↔ industry skills gaps",
-      "MoU-based collaborations aligned to academic calendars and student learning levels",
-      "Programme focus: Agentic AI, Data Analytics, Prompt Engineering, LLMs, and applied tech tracks",
-      "Helps institutions future-proof students with structured, hands-on training delivered on campus",
-      "Primary contact for Prime Learning (learning@primelearning.ae)",
-    ],
-  },
-  {
     name: "Biswajit Sircar",
     role: "Senior Director, HR",
     portrait: teamPortrait("biswajit-sircar.png"),
