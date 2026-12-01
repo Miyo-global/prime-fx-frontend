@@ -131,7 +131,6 @@ export default function RootLayout({ children, }: Readonly<{
             contactType: channel.division,
             email: channel.email,
             telephone: channel.phone,
-            name: channel.contactName,
             availableLanguage: ["English", "Arabic"],
         })),
         address: {

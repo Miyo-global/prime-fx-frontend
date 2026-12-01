@@ -64,12 +64,6 @@ export function CommunicationContacts({
             >
               {channel.email}
             </a>
-            <p
-              className={`mt-3 text-sm ${isLegacy ? "text-white/60" : ""}`}
-              style={isLegacy ? undefined : { color: "var(--text-secondary)" }}
-            >
-              {channel.contactName}
-            </p>
             <a
               href={channel.phoneHref}
               className={`mt-1 block max-w-full break-words text-sm leading-snug transition-colors sm:text-base ${

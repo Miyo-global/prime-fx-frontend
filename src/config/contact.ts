@@ -1,7 +1,6 @@
 export type CommunicationContact = {
   division: string;
   email: string;
-  contactName: string;
   phone: string;
   phoneHref: string;
 };
@@ -11,7 +10,6 @@ export const COMMUNICATION_CONTACTS: CommunicationContact[] = [
   {
     division: "Prime Learning",
     email: "learning@primelearning.ae",
-    contactName: "[removed]",
     phone: "+91 95505 33955",
     phoneHref: "tel:+919550533955",
   },
