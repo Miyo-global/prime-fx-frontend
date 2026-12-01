@@ -32,12 +32,6 @@ export const LEADERSHIP_TEAM: LeadershipMember[] = [
     portrait: "/team/rajesh-chandra-roy.png",
   },
   {
-    name: "[removed]",
-    role: "India Business Head",
-    portrait: "/team/removed.png",
-    portraitZoom: 1.45,
-  },
-  {
     name: "Biswajit Sircar",
     role: "Senior Director — HR",
     portrait: "/team/biswajit-sircar.png",
